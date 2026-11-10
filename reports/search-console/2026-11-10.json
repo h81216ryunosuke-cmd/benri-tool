@@ -1,0 +1,19 @@
+{
+  "fetchedAt": "2026-11-10T03:17:33.412Z",
+  "period": {
+    "start": "2026-11-03",
+    "end": "2026-11-10"
+  },
+  "siteUrl": "https://benri-tool.pages.dev/",
+  "rows": [
+    {
+      "keys": [
+        "https://benri-tool.pages.dev/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    }
+  ]
+}
